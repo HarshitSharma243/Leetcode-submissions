@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0014-longest-common-prefix](https://github.com/HarshitSharma243/Leetcode-submissions/tree/master/0014-longest-common-prefix) |
 | [1299-replace-elements-with-greatest-element-on-right-side](https://github.com/HarshitSharma243/Leetcode-submissions/tree/master/1299-replace-elements-with-greatest-element-on-right-side) |
 ## Binary Search
 |  |
@@ -19,4 +20,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0374-guess-number-higher-or-lower](https://github.com/HarshitSharma243/Leetcode-submissions/tree/master/0374-guess-number-higher-or-lower) |
+## String
+|  |
+| ------- |
+| [0014-longest-common-prefix](https://github.com/HarshitSharma243/Leetcode-submissions/tree/master/0014-longest-common-prefix) |
+## Trie
+|  |
+| ------- |
+| [0014-longest-common-prefix](https://github.com/HarshitSharma243/Leetcode-submissions/tree/master/0014-longest-common-prefix) |
 <!---LeetCode Topics End-->
