@@ -10,10 +10,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/HarshitSharma243/Leetcode-submissions/tree/master/0014-longest-common-prefix) |
+| [0033-search-in-rotated-sorted-array](https://github.com/HarshitSharma243/Leetcode-submissions/tree/master/0033-search-in-rotated-sorted-array) |
 | [1299-replace-elements-with-greatest-element-on-right-side](https://github.com/HarshitSharma243/Leetcode-submissions/tree/master/1299-replace-elements-with-greatest-element-on-right-side) |
 ## Binary Search
 |  |
 | ------- |
+| [0033-search-in-rotated-sorted-array](https://github.com/HarshitSharma243/Leetcode-submissions/tree/master/0033-search-in-rotated-sorted-array) |
 | [0367-valid-perfect-square](https://github.com/HarshitSharma243/Leetcode-submissions/tree/master/0367-valid-perfect-square) |
 | [0374-guess-number-higher-or-lower](https://github.com/HarshitSharma243/Leetcode-submissions/tree/master/0374-guess-number-higher-or-lower) |
 ## Interactive
