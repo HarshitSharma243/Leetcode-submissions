@@ -5,12 +5,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0009-palindrome-number](https://github.com/HarshitSharma243/Leetcode-submissions/tree/master/0009-palindrome-number) |
+| [0066-plus-one](https://github.com/HarshitSharma243/Leetcode-submissions/tree/master/0066-plus-one) |
 | [0367-valid-perfect-square](https://github.com/HarshitSharma243/Leetcode-submissions/tree/master/0367-valid-perfect-square) |
 ## Array
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/HarshitSharma243/Leetcode-submissions/tree/master/0014-longest-common-prefix) |
 | [0033-search-in-rotated-sorted-array](https://github.com/HarshitSharma243/Leetcode-submissions/tree/master/0033-search-in-rotated-sorted-array) |
+| [0066-plus-one](https://github.com/HarshitSharma243/Leetcode-submissions/tree/master/0066-plus-one) |
 | [0162-find-peak-element](https://github.com/HarshitSharma243/Leetcode-submissions/tree/master/0162-find-peak-element) |
 | [1299-replace-elements-with-greatest-element-on-right-side](https://github.com/HarshitSharma243/Leetcode-submissions/tree/master/1299-replace-elements-with-greatest-element-on-right-side) |
 ## Binary Search
