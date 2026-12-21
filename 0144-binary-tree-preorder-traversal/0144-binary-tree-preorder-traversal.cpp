@@ -10,20 +10,20 @@
  * };
  */
 class Solution {
-public:
-    void preorder(TreeNode* root, vector<int>& ans) {
-        if (root == nullptr) {
-            return;
-        }
-        
-        ans.push_back(root->val);   // 1. Visit Root
-        preorder(root->left, ans);  // 2. Traverse Left
-        preorder(root->right, ans); // 3. Traverse Right
-    }
+ public:
+  vector<int> preorderTraversal(TreeNode* root) {
+    vector<int> ans;
+    preorder(root, ans);
+    return ans;
+  }
 
-    vector<int> preorderTraversal(TreeNode* root) {
-        vector<int> ans;
-        preorder(root, ans);
-        return ans;
-    }
+ private:
+  void preorder(TreeNode* root, vector<int>& ans) {
+    if (root == nullptr)
+      return;
+
+    ans.push_back(root->val);
+    preorder(root->left, ans);
+    preorder(root->right, ans);
+  }
 };
