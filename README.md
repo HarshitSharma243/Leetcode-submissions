@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0031-next-permutation](https://github.com/HarshitSharma243/Leetcode-submissions/tree/master/0031-next-permutation) |
 | [0033-search-in-rotated-sorted-array](https://github.com/HarshitSharma243/Leetcode-submissions/tree/master/0033-search-in-rotated-sorted-array) |
 | [0066-plus-one](https://github.com/HarshitSharma243/Leetcode-submissions/tree/master/0066-plus-one) |
+| [0128-longest-consecutive-sequence](https://github.com/HarshitSharma243/Leetcode-submissions/tree/master/0128-longest-consecutive-sequence) |
 | [0162-find-peak-element](https://github.com/HarshitSharma243/Leetcode-submissions/tree/master/0162-find-peak-element) |
 | [0217-contains-duplicate](https://github.com/HarshitSharma243/Leetcode-submissions/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/HarshitSharma243/Leetcode-submissions/tree/master/0268-missing-number) |
@@ -42,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0128-longest-consecutive-sequence](https://github.com/HarshitSharma243/Leetcode-submissions/tree/master/0128-longest-consecutive-sequence) |
 | [0217-contains-duplicate](https://github.com/HarshitSharma243/Leetcode-submissions/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/HarshitSharma243/Leetcode-submissions/tree/master/0268-missing-number) |
 ## Sorting
@@ -87,4 +89,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0031-next-permutation](https://github.com/HarshitSharma243/Leetcode-submissions/tree/master/0031-next-permutation) |
+## Union-Find
+|  |
+| ------- |
+| [0128-longest-consecutive-sequence](https://github.com/HarshitSharma243/Leetcode-submissions/tree/master/0128-longest-consecutive-sequence) |
 <!---LeetCode Topics End-->
