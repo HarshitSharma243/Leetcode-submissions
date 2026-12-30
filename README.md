@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0875-koko-eating-bananas](https://github.com/HarshitSharma243/Leetcode-submissions/tree/master/0875-koko-eating-bananas) |
 | [0977-squares-of-a-sorted-array](https://github.com/HarshitSharma243/Leetcode-submissions/tree/master/0977-squares-of-a-sorted-array) |
 | [1299-replace-elements-with-greatest-element-on-right-side](https://github.com/HarshitSharma243/Leetcode-submissions/tree/master/1299-replace-elements-with-greatest-element-on-right-side) |
+| [1929-concatenation-of-array](https://github.com/HarshitSharma243/Leetcode-submissions/tree/master/1929-concatenation-of-array) |
 ## Binary Search
 |  |
 | ------- |
@@ -135,4 +136,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0053-maximum-subarray](https://github.com/HarshitSharma243/Leetcode-submissions/tree/master/0053-maximum-subarray) |
 | [0152-maximum-product-subarray](https://github.com/HarshitSharma243/Leetcode-submissions/tree/master/0152-maximum-product-subarray) |
+## Simulation
+|  |
+| ------- |
+| [1929-concatenation-of-array](https://github.com/HarshitSharma243/Leetcode-submissions/tree/master/1929-concatenation-of-array) |
 <!---LeetCode Topics End-->
