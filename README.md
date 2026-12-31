@@ -48,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/HarshitSharma243/Leetcode-submissions/tree/master/0014-longest-common-prefix) |
+| [0125-valid-palindrome](https://github.com/HarshitSharma243/Leetcode-submissions/tree/master/0125-valid-palindrome) |
 ## Trie
 |  |
 | ------- |
@@ -109,6 +110,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0031-next-permutation](https://github.com/HarshitSharma243/Leetcode-submissions/tree/master/0031-next-permutation) |
+| [0125-valid-palindrome](https://github.com/HarshitSharma243/Leetcode-submissions/tree/master/0125-valid-palindrome) |
 | [0977-squares-of-a-sorted-array](https://github.com/HarshitSharma243/Leetcode-submissions/tree/master/0977-squares-of-a-sorted-array) |
 ## Union-Find
 |  |
